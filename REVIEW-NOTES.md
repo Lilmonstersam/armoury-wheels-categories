@@ -64,3 +64,10 @@ the local mockup. Full keyword/source notes are in docs/6-stud-keyword-research.
 Please verify the vehicle/axle fitment wording, part numbers, published load and
 dimensions, imagery and proposed SEO copy before client-site implementation.
 The existing request for the renewed ISO certificate remains open.
+
+## 30 November 2026: 6 stud fitment questions
+
+- Updated the fitment questions and hero fitment summary on `light-truck-drive-steer-6-stud.html` using `What Wheels Suit Small Trucks.pdf` (Isuzu NPR 45/55-155 and Hino 300 Series 716/717 for 16 × 5.5-inch 6-stud, plus signposting to 17.5-inch, 19.5-inch and 5-stud rims for other Isuzu, Hino and Fuso 4x2 models, and a note that unlisted makes such as UD require a team check).
+- Updated the 4WD FAQ to state explicitly that Armoury Wheels does not offer wheels for any 4WD vehicles, including 4WD Isuzus.
+- Excluded sleeve nuts and optional nut, hub and axle covers per feedback.
+- Noted two PDF discrepancies kept out of live copy for client verification: the PDF lists `16.5 x 5.5"` (official published product spec `16 × 5.5 inches` retained) and lists `Canter FG` on the 4x2 17.5 × 6.00-inch row (omitted to stay consistent with the no-4WD policy).

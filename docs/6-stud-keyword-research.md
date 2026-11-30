@@ -28,8 +28,8 @@ The returned organic results for `6 stud wheels` include general wheel retailers
 - H1: **6 Stud Truck Wheels**. Title: **6 Stud Truck Wheels | 16-Inch 6/222 | Armoury Wheels**.
 - State 16 × 5.5 inches, 6/222 PCD, light-truck drive/steer and Japanese truck fitment in the opening content.
 - Use truck alloy wheels, alloy truck rims, light truck rims and 16 inch truck rims in relevant product/fitment copy. Avoid a list of keyword variants in the customer flow.
-- Cover Isuzu truck wheels and Isuzu NPR search intent through a fitment FAQ. The product source lists small Isuzu, Hino and Fuso trucks with 6/222 PCD, but does not confirm individual models or years. Ask for a complete vehicle/axle check rather than claiming universal NPR compatibility.
-- Explain that stud count alone does not determine fitment; do not equate six-stud 4WD and 6/222 truck wheels.
+- Cover Isuzu truck wheels and Isuzu NPR search intent through the fitment FAQs using the supplied `What Wheels Suit Small Trucks.pdf` guide: identify 4x2 Isuzu NPR 45/55-155 and Hino 300 Series 716 and 717 for this 16 × 5.5-inch 6-stud wheel, signpost other 4x2 Isuzu, Hino and Fuso models to the matching 17.5-inch, 19.5-inch or 5-stud rims, note that unlisted makes such as UD require a team check, and disregard sleeve nuts and optional nut, hub and axle covers.
+- State explicitly that Armoury Wheels does not offer wheels for any 4WD vehicles, including 4WD Isuzus, and that stud count alone does not determine fitment.
 
 ## Product facts and imagery
 
